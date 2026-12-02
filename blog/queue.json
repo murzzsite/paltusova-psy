@@ -1,15 +1,15 @@
 {
   "site": "https://verapal.ru",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "skolko-stoit-seans-psihologa-onlajn",
       "title": "Сколько стоит сеанс психолога онлайн: разовая сессия или абонемент",
+      "url": "https://verapal.ru/blog/skolko-stoit-seans-psihologa-onlajn/",
       "date": "2026-12-02"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "kogda-pora-k-psihologu",
       "title": "Когда пора к психологу: 9 признаков и что делать дальше",
