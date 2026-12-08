@@ -1,7 +1,16 @@
 {
   "site": "https://verapal.ru",
-  "updated": "2026-12-07",
-  "awaiting": [],
+  "updated": "2026-12-08",
+  "awaiting": [
+    {
+      "slug": "semejnaya-konsultaciya-psihologa-onlajn",
+      "path": "articles/semejnaya-konsultaciya-psihologa-onlajn.md",
+      "title": "Семейная консультация психолога онлайн: когда она нужна паре и как к ней подойти",
+      "description": "Семейная консультация психолога онлайн: с чем приходят пары, как предложить это партнёру, как подготовиться и что делать, если он не хочет идти.",
+      "reading_time": "3 мин чтения",
+      "preview_url": "https://verapal.ru/blog/preview/fbfb01cee6b3/semejnaya-konsultaciya-psihologa-onlajn/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
