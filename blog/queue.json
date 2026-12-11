@@ -1,18 +1,15 @@
 {
   "site": "https://verapal.ru",
   "updated": "2026-12-11",
-  "awaiting": [
-    {
-      "slug": "semejnaya-konsultaciya-psihologa-onlajn",
-      "path": "articles/semejnaya-konsultaciya-psihologa-onlajn.md",
-      "title": "Семейная консультация психолога онлайн: когда она нужна паре и как к ней подойти",
-      "description": "Семейная консультация психолога онлайн: с чем приходят пары, как предложить это партнёру, как подготовиться и что делать, если он не хочет идти.",
-      "reading_time": "3 мин чтения",
-      "preview_url": "https://verapal.ru/blog/preview/fbfb01cee6b3/semejnaya-konsultaciya-psihologa-onlajn/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [],
   "published": [
+    {
+      "slug": "semejnaya-konsultaciya-psihologa-onlajn",
+      "title": "Семейная консультация психолога онлайн: когда она нужна паре и как к ней подойти",
+      "url": "https://verapal.ru/blog/semejnaya-konsultaciya-psihologa-onlajn/",
+      "date": "2026-12-11"
+    },
     {
       "slug": "skolko-stoit-seans-psihologa-onlajn",
       "title": "Сколько стоит сеанс психолога онлайн: разовая сессия или абонемент",
