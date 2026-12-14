@@ -1,7 +1,32 @@
 {
   "site": "https://verapal.ru",
-  "updated": "2026-12-13",
-  "awaiting": [],
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "hochu-razobratsya-v-sebe",
+      "path": "articles/hochu-razobratsya-v-sebe.md",
+      "title": "Хочу разобраться в себе: с чего начать, если непонятно, что не так",
+      "description": "Непонятно, чего вы хотите и почему ничего не радует? Вопросы и простые упражнения, чтобы разобраться в себе, и как с этим помогает психолог онлайн.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://verapal.ru/blog/preview/3313a680d271/hochu-razobratsya-v-sebe/"
+    },
+    {
+      "slug": "nizkaya-samoocenka-chto-delat",
+      "path": "articles/nizkaya-samoocenka-chto-delat.md",
+      "title": "Низкая самооценка: как перестать обесценивать себя",
+      "description": "Обесцениваете свои успехи и боитесь ошибиться? Разбираем, как проявляется низкая самооценка, откуда она берётся и что можно делать уже на этой неделе.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://verapal.ru/blog/preview/8dd0743df54f/nizkaya-samoocenka-chto-delat/"
+    },
+    {
+      "slug": "postoyannaya-trevoga-chto-delat",
+      "path": "articles/postoyannaya-trevoga-chto-delat.md",
+      "title": "Тревога без причины: как с ней справляться и когда просить помощи",
+      "description": "Беспокойство появляется будто на пустом месте и не даёт отдохнуть? Что помогает в моменте, как понять свои триггеры и когда идти к психологу или врачу.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://verapal.ru/blog/preview/2de6f92f198d/postoyannaya-trevoga-chto-delat/"
+    }
+  ],
   "scheduled": [],
   "published": [
     {
