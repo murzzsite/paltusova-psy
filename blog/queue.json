@@ -1,37 +1,27 @@
 {
   "site": "https://verapal.ru",
   "updated": "2026-12-15",
-  "awaiting": [
-    {
-      "slug": "kak-vybrat-psihologa-onlajn",
-      "path": "articles/kak-vybrat-psihologa-onlajn.md",
-      "title": "Как выбрать психолога онлайн и понять, что вы подходите друг другу",
-      "description": "Как выбрать психолога онлайн: какие вопросы задать до первой сессии, что должно насторожить и как понять, что специалист вам подходит.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://verapal.ru/blog/preview/6cca22a0e143/kak-vybrat-psihologa-onlajn/"
-    },
-    {
-      "slug": "nizkaya-samoocenka-chto-delat",
-      "path": "articles/nizkaya-samoocenka-chto-delat.md",
-      "title": "Низкая самооценка: как перестать обесценивать себя",
-      "description": "Обесцениваете свои успехи и боитесь ошибиться? Разбираем, как проявляется низкая самооценка, откуда она берётся и что можно делать уже на этой неделе.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://verapal.ru/blog/preview/8dd0743df54f/nizkaya-samoocenka-chto-delat/"
-    },
-    {
-      "slug": "postoyannaya-trevoga-chto-delat",
-      "path": "articles/postoyannaya-trevoga-chto-delat.md",
-      "title": "Тревога без причины: как с ней справляться и когда просить помощи",
-      "description": "Беспокойство появляется будто на пустом месте и не даёт отдохнуть? Что помогает в моменте, как понять свои триггеры и когда идти к психологу или врачу.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://verapal.ru/blog/preview/2de6f92f198d/postoyannaya-trevoga-chto-delat/"
-    }
-  ],
+  "awaiting": [],
   "scheduled": [
     {
       "slug": "hochu-razobratsya-v-sebe",
       "title": "Хочу разобраться в себе: с чего начать, если непонятно, что не так",
       "date": "2026-12-18"
+    },
+    {
+      "slug": "kak-vybrat-psihologa-onlajn",
+      "title": "Как выбрать психолога онлайн и понять, что вы подходите друг другу",
+      "date": "2026-12-25"
+    },
+    {
+      "slug": "nizkaya-samoocenka-chto-delat",
+      "title": "Низкая самооценка: как перестать обесценивать себя",
+      "date": "2027-01-01"
+    },
+    {
+      "slug": "postoyannaya-trevoga-chto-delat",
+      "title": "Тревога без причины: как с ней справляться и когда просить помощи",
+      "date": "2027-01-08"
     }
   ],
   "published": [
