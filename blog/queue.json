@@ -3,14 +3,6 @@
   "updated": "2026-12-15",
   "awaiting": [
     {
-      "slug": "hochu-razobratsya-v-sebe",
-      "path": "articles/hochu-razobratsya-v-sebe.md",
-      "title": "Хочу разобраться в себе: с чего начать, если непонятно, что не так",
-      "description": "Непонятно, чего вы хотите и почему ничего не радует? Вопросы и простые упражнения, чтобы разобраться в себе, и как с этим помогает психолог онлайн.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://verapal.ru/blog/preview/3313a680d271/hochu-razobratsya-v-sebe/"
-    },
-    {
       "slug": "kak-vybrat-psihologa-onlajn",
       "path": "articles/kak-vybrat-psihologa-onlajn.md",
       "title": "Как выбрать психолога онлайн и понять, что вы подходите друг другу",
@@ -35,7 +27,13 @@
       "preview_url": "https://verapal.ru/blog/preview/2de6f92f198d/postoyannaya-trevoga-chto-delat/"
     }
   ],
-  "scheduled": [],
+  "scheduled": [
+    {
+      "slug": "hochu-razobratsya-v-sebe",
+      "title": "Хочу разобраться в себе: с чего начать, если непонятно, что не так",
+      "date": "2026-12-18"
+    }
+  ],
   "published": [
     {
       "slug": "semejnaya-konsultaciya-psihologa-onlajn",
