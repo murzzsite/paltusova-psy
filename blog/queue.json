@@ -1,13 +1,8 @@
 {
   "site": "https://verapal.ru",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "hochu-razobratsya-v-sebe",
-      "title": "Хочу разобраться в себе: с чего начать, если непонятно, что не так",
-      "date": "2026-12-18"
-    },
     {
       "slug": "kak-vybrat-psihologa-onlajn",
       "title": "Как выбрать психолога онлайн и понять, что вы подходите друг другу",
@@ -25,6 +20,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "hochu-razobratsya-v-sebe",
+      "title": "Хочу разобраться в себе: с чего начать, если непонятно, что не так",
+      "url": "https://verapal.ru/blog/hochu-razobratsya-v-sebe/",
+      "date": "2026-12-18"
+    },
     {
       "slug": "semejnaya-konsultaciya-psihologa-onlajn",
       "title": "Семейная консультация психолога онлайн: когда она нужна паре и как к ней подойти",
