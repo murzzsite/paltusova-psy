@@ -316,3 +316,22 @@ h3 { font-size: 20px; margin-bottom: 8px; }
   .dialogue__line { flex-direction: column; gap: 2px; }
   .dialogue__role { min-width: 0; }
 }
+
+/* Seasonal self-reflection link */
+.year-invite { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin: 0 auto 34px; padding: 27px 34px; max-width: 1132px; background: #e6e9de; border: 1px solid #d5dccd; border-radius: var(--radius); }
+.year-invite__tag { font-weight: 600; font-size: 13px; color: #506549; margin-bottom: 5px; }
+.year-invite h2 { margin-bottom: 8px; }
+.year-invite p:not(.year-invite__tag) { color: var(--clr-text-soft); }
+@media (max-width: 1180px) { .year-invite { margin-inline: 24px; } }
+@media (max-width: 640px) { .year-invite { display: block; padding: 22px; margin-inline: 16px; } .year-invite .btn { margin-top: 17px; white-space: normal; } }
+@media (max-width: 560px) {
+  .header__inner { gap: 8px; padding-inline: 16px; }
+  .header .logo { flex: 1 1 auto; min-width: 0; gap: 6px; font-size: 16px; }
+  .header .logo svg { width: 27px; height: 27px; }
+  .header__actions { gap: 8px; }
+  .header__actions .btn { padding-inline: 12px; }
+  .header .burger { flex-shrink: 0; }
+}
+@media (max-width: 420px) {
+  .header .logo__suffix, .header__phone { display: none; }
+}

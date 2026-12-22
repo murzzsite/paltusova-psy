@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Что взять в 2027 — новогодний тест Веры Палтусовой</title>
+  <meta name="description" content="Пять вопросов для спокойной саморефлексии в конце года. Найдите маленький ориентир на 2027 год. Тест психолога Веры Палтусовой.">
+  <link rel="canonical" href="https://verapal.ru/test-2027.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="test-2027.css">
+  <script src="test-2027.js" defer></script>
+</head>
+<body class="year-quiz">
+  <header class="quiz-header">
+    <div class="container quiz-header__inner">
+      <a class="logo" href="./">Вера Палтусова <span class="logo__suffix">· психолог</span></a>
+      <a class="quiz-home" href="./">На главную <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="container quiz-main">
+    <aside class="quiz-intro">
+      <p class="quiz-kicker"><span aria-hidden="true">✳</span> Пять вопросов для себя</p>
+      <h1>Что взять <br>в 2027?</h1>
+      <p class="quiz-intro__text">Мягкая пауза между годами. Оглянитесь на прожитое и выберите, чему хочется дать немного больше места в новом году.</p>
+      <div class="quiz-illustration" aria-hidden="true">
+        <p>Пусть новый год<br>начнётся с заботы<br>о себе.</p>
+        <span>2027</span>
+      </div>
+      <p class="quiz-privacy">Тест для саморефлексии, без диагностики. Ответы остаются в этой вкладке и не отправляются.</p>
+    </aside>
+    <section class="quiz-card" aria-label="Новогодний тест">
+      <div id="question-panel">
+        <div class="quiz-progress"><span id="step-label">Вопрос 1 из 5</span><span id="step-percent" aria-hidden="true">0%</span></div>
+        <div class="quiz-progress__track" role="progressbar" aria-label="Прогресс" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><div id="step-fill"></div></div>
+        <h2 id="question" tabindex="-1">Загрузка вопроса…</h2>
+        <p class="quiz-hint">Выберите вариант, который ближе вам сегодня.</p>
+        <div id="options" role="radiogroup" aria-labelledby="question"></div>
+        <div class="quiz-actions">
+          <button type="button" class="btn btn--ghost" id="back">Назад</button>
+          <button type="button" class="btn btn--primary" id="next" disabled>Далее <span aria-hidden="true">→</span></button>
+        </div>
+        <noscript><p>Для интерактивного теста включите JavaScript в браузере.</p></noscript>
+      </div>
+      <div id="result-panel" hidden>
+        <p class="quiz-kicker result-kicker"><span aria-hidden="true">✳</span> Ваш ориентир на новый год</p>
+        <h2 id="result-title" tabindex="-1"></h2>
+        <p id="result-description" class="result-description"></p>
+        <div class="result-exercise"><h3>Один маленький шаг</h3><p id="result-action"></p></div>
+        <p class="result-note">Если этот ориентир вам откликается, сохраните его для себя. Можно взять из результата только то, что подходит именно вам.</p>
+        <div class="result-actions">
+          <a class="btn btn--primary" href="./#lead">Записаться к Вере</a>
+          <a class="quiz-contact" href="https://t.me/verapaltusova">Написать в Telegram</a>
+        </div>
+        <button type="button" class="restart" id="restart">↻ Пройти ещё раз</button>
+      </div>
+    </section>
+  </main>
+  <footer class="quiz-footer"><div class="container"><span>Вера Палтусова · психолог онлайн</span><a href="privacy.html">Политика конфиденциальности</a></div></footer>
+</body>
+</html>
