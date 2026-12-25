@@ -1,13 +1,8 @@
 {
   "site": "https://verapal.ru",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "kak-vybrat-psihologa-onlajn",
-      "title": "Как выбрать психолога онлайн и понять, что вы подходите друг другу",
-      "date": "2026-12-25"
-    },
     {
       "slug": "nizkaya-samoocenka-chto-delat",
       "title": "Низкая самооценка: как перестать обесценивать себя",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "kak-vybrat-psihologa-onlajn",
+      "title": "Как выбрать психолога онлайн и понять, что вы подходите друг другу",
+      "url": "https://verapal.ru/blog/kak-vybrat-psihologa-onlajn/",
+      "date": "2026-12-25"
+    },
     {
       "slug": "hochu-razobratsya-v-sebe",
       "title": "Хочу разобраться в себе: с чего начать, если непонятно, что не так",
