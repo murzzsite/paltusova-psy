@@ -1,13 +1,8 @@
 {
   "site": "https://verapal.ru",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "nizkaya-samoocenka-chto-delat",
-      "title": "Низкая самооценка: как перестать обесценивать себя",
-      "date": "2027-01-01"
-    },
     {
       "slug": "postoyannaya-trevoga-chto-delat",
       "title": "Тревога без причины: как с ней справляться и когда просить помощи",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "nizkaya-samoocenka-chto-delat",
+      "title": "Низкая самооценка: как перестать обесценивать себя",
+      "url": "https://verapal.ru/blog/nizkaya-samoocenka-chto-delat/",
+      "date": "2027-01-01"
+    },
     {
       "slug": "kak-vybrat-psihologa-onlajn",
       "title": "Как выбрать психолога онлайн и понять, что вы подходите друг другу",
